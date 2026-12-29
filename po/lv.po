@@ -3,7 +3,7 @@
 # This file is distributed under the same license as the PACKAGE package.
 # Rihards Priedītis <rprieditis@gmail.com>, 2026.
 msgid ""
-msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-11-07 03:22+0100\nPO-Revision-Date: 2026-12-25 19:32+0000\nLast-Translator: Rihards Priedītis <rprieditis@gmail.com>\nLanguage-Team: Latvian <https://l10n.opensuse.org/projects/quiz/quiz/lv/>\nLanguage: lv\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= 19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\nX-Generator: Weblate 2026.12.2\n"
+msgstr "Project-Id-Version: PACKAGE VERSION\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-11-07 03:22+0100\nPO-Revision-Date: 2026-12-30 12:14+0000\nLast-Translator: Rihards Priedītis <rprieditis@gmail.com>\nLanguage-Team: Latvian <https://l10n.opensuse.org/projects/quiz/quiz/lv/>\nLanguage: lv\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= 19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\nX-Generator: Weblate 2026.12.2\n"
 
 msgid "openSUSE Arm"
 msgstr "openSUSE Arm"
@@ -585,7 +585,7 @@ msgid "By mounting a writable Btrfs subvolume directly"
 msgstr "Tieši montējot rakstāmu Btrfs apakšsējumu"
 
 msgid "By disabling read-only mode during boot"
-msgstr "Sāknēšanas laikā izslēdzot tikai lasīšanas režīmu"
+msgstr "Sāknēšanas laikā atspējojot tikai lasīšanas režīmu"
 
 msgid "Through rpm-ostree layering"
 msgstr "Ar rpm-ostree slāņošanu"
@@ -693,7 +693,7 @@ msgid "kernel-rt disables preemption"
 msgstr "kernel-rt atspējo izspiešanu"
 
 msgid "kernel-rt has full real-time preemption enabled"
-msgstr "kernel-rt ir ieslēgta pilna reāllaika izspiešana"
+msgstr "kernel-rt ir iespējota pilna reāllaika izspiešana"
 
 msgid "kernel-rt has less security features"
 msgstr "kernel-rt ir mazāk drošības iespēju"
@@ -2802,7 +2802,7 @@ msgid "19"
 msgstr "19"
 
 msgid "Enabling FIPS mode on a SUSE system can have which of the following side effects?"
-msgstr "Kāda blakusietekme var būt FIPS režīma ieslēgšanai SUSE sistēmā?"
+msgstr "Kāda blakusietekme var būt FIPS režīma iespējošanai SUSE sistēmā?"
 
 msgid "It allows all cryptographic algorithms, including insecure ones."
 msgstr "Tas atļauj visus kriptogrāfijas algoritmus, arī nedrošos."
@@ -3108,7 +3108,7 @@ msgid "Displays user preferences"
 msgstr "Parāda lietotāja iestatījumus"
 
 msgid "Which Zypper command enables parallel package downloads?"
-msgstr "Kura Zypper komanda ieslēdz paralēlu pakotņu lejupielādi?"
+msgstr "Kura Zypper komanda iespējo paralēlu pakotņu lejupielādi?"
 
 msgid "zypper --fast"
 msgstr "zypper --fast"
